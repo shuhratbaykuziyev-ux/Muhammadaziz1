@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .rasm {
+            width: 100%;
+            height: 650px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <img style="height: 50px;" src="./BMW logo.svg" alt="">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">BMW1</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">BMW2</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link text-white">BMW3</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link text-white">BMW4</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Qaysi bmw" aria-label="Search" />
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        Qidish
+                    </button>
+                </form>
+                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Versiya topish</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="mb-3">
+                                    <label class="form-label">Versiyasi</label>
+                                    <input class="form-control" type="text" placeholder="Versiyasi">
+                                </div>
+                                <div class="">
+                                    <label class="form-label">Brend</label>
+                                    <input class="form-control" type="text" placeholder="Brend">
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Yopish</button>
+                                <button type="button" class="btn btn-primary">Saqlash</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <section>
+            <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="rasm">
+                            <img src="./image copy 4.png" class="photo d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>BMW x6</h5>
+                            <p>Bu yerda turli xil BMWlar bor</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="rasm">
+                            <img src="./image copy.png" class="photo d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>BMW m2</h5>
+                            <p>Bu yerda turli xil BMWlar bor</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="rasm">
+                            <img src="./image copy 5.png" class="photo d-block w-100" alt="...">
+                        </div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>BMW m4</h5>
+                            <p>Bu yerda turli xil BMWlar bor</p>
+                        </div>
+
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+        <section>
+            <div class="container p-3">
+                <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                BMW m3
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                BMW M3 - bu BMW 3 seriyasining yuqori samarali versiyasi bo'lib , BMW ning ichki
+                                motorsport bo'limi BMW M GmbH tomonidan ishlab chiqilgan . 1986-yilda E30 M3 taqdim
+                                etilganidan beri M3 modellari 3 seriyasining har bir avlodi uchun ishlab chiqarilgan.
+
+                                Dastlabki model kupe kuzovi uslubida mavjud edi, ko'p o'tmay esa kabriolet kuzovi uslubi
+                                sotuvga chiqarildi. M3 sedanlari dastlab E36 (1994–1999) va E90 (2008–2012) avlodlarida
+                                taklif qilingan. 2014-yildan beri kupe va kabriolet modellari 4-seriya qatori sifatida
+                                qayta brendlashtirildi, bu esa yuqori samarali variantni M4 ga aylantirdi . O'shandan
+                                beri 3-seriyaning variantlarida M3 sedan sifatida ishlab chiqarilgan, 2020-yilgacha, M3
+                                sedan varianti bilan birga birinchi marta ekstremal (Touring) sifatida ishlab
+                                chiqarilgan
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                BMW m4
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                BMW M4 - bu BMWning motorsport bo'limi BMW M GmbH tomonidan ishlab chiqilgan va
+                                2014-yildan beri ishlab chiqarilayotgan BMW 4-seriyali avtomobilining yuqori samarali
+                                versiyasidir .
+
+                                3-seriyaning kupe va kabriolet versiyalarini 4-seriyaga ajratuvchi qayta raqamlashning
+                                bir qismi sifatida M4 BMW M3 ning ushbu versiyalarini almashtirdi . Standart BMW
+                                4-seriyasiga nisbatan yangilanishlar yangilangan dvigatel , osma tizim , egzoz tizimi ,
+                                tormozlar va og'irlikni kamaytirish choralarini , jumladan, avtomobil tomida va eshik
+                                kartalarida uglerod tolasidan ko'proq foydalanishni o'z ichiga oladi
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                BMW m5
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                BMW M5 - bu BMWning motorsport bo'limi BMW M GmbH tomonidan ishlab chiqilgan va
+                                1984-yildan beri vaqti-vaqti bilan uzilishlar bilan ishlab chiqarilgan BMW 5-seriyali
+                                avtomobilining yuqori samarali versiyasidir . M5 doimiy ravishda sedan kuzovi uslubida,
+                                ba'zi mamlakatlarda esa avtomashina sifatida ham ishlab chiqarilgan . [ 1 ] [ 2 ] [ 3 ]
+
+                                Birinchi M5 modeli 1984-yil oxiridan boshlab E28 535i shassisida M1 dvigatelidan
+                                o'zgartirilgan holda qo'lda yig'ilgan bo'lib , bu uni o'sha paytdagi eng tezkor ishlab
+                                chiqarish sedaniga aylantirgan. [ 4 ] M5 modellari 1984-yildan beri 5-seriyaning har bir
+                                avlodi uchun ishlab chiqarilgan, ishlab chiqarishda vaqti-vaqti bilan uzilishlar bo'lgan
+                                (1995-1998, 2023-2024).
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseturt" aria-expanded="true" aria-controls="collapseOne">
+                                BMW m6
+                            </button>
+                        </h2>
+                        <div id="collapseturt" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                BMW M6 - bu 1983 yildan 2019 yilgacha BMW M sub-brend ostida (1990 yildan 2004 yilgacha
+                                tanaffus bilan) sotilgan 6-seriyaning yuqori samarali versiyasi .
+
+                                Kupe kuzovi uslubida taqdim etilgan M6, keyingi avlodlar uchun kabriolet va fastback
+                                sedan ("Gran Coupe") kuzov uslublarida ham ishlab chiqarilgan. 6-seriyaning dastlabki
+                                uch avlodining har biri uchun M6 modeli ishlab chiqarilgan. [ 1 ] M6 ishlab chiqarilishi
+                                2019-yilda yakunlandi va uning o'rnini 2019-yilda BMW M8 egalladi
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapsebesh" aria-expanded="true" aria-controls="collapseOne">
+                                BMW x7
+                            </button>
+                        </h2>
+                        <div id="collapsebesh" class="accordion-collapse collapse"
+                            data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                BMW X7 - BMW tomonidan ishlab chiqarilgan to'liq o'lchamli hashamatli krossover sport
+                                avtomobili . Bu BMWning o'z qatoridagi eng katta va ikkinchi eng qimmat SUV avtomobili
+                                bo'lib, brend uchun flagman SUV hisoblanadi va BMW 7 seriyasining 6 va 7-avlodlaridan
+                                dizayn elementlarini oladi . [ 3 ]
+
+                                X7 birinchi marta BMW tomonidan 2014-yil mart oyida e'lon qilingan edi. [ 4 ] U rasman
+                                2018-yil 17-oktabrda taqdim etildi, oldindan buyurtmalar onlayn qabul qilindi. X7
+                                dilerlarda 2019-yil mart oyidan beri mavjud.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+</body>
+
+</html>
